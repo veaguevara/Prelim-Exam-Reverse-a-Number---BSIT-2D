@@ -1,0 +1,7 @@
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\bin\Debug\ReverseANumber_GUEVARA.exe.config
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\bin\Debug\ReverseANumber_GUEVARA.exe
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\bin\Debug\ReverseANumber_GUEVARA.pdb
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\obj\Debug\ReverseANumber_GUEVARA.csproj.AssemblyReference.cache
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\obj\Debug\ReverseANumber_GUEVARA.csproj.CoreCompileInputs.cache
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\obj\Debug\ReverseANumber_GUEVARA.exe
+C:\Users\kurtd\source\repos\ReverseANumber_GUEVARA\obj\Debug\ReverseANumber_GUEVARA.pdb
