@@ -25,17 +25,6 @@ namespace ReverseANumber_GUEVARA
             {
                 Console.Write(s.Pop());
             }
-            Console.Write("Reversed: ");
-            while (s.Count > 0)
-            {
-                Console.Write(s.Pop());
-            }
-            Console.Write("Reversed: ");
-            while (s.Count > 0)
-            {
-                Console.Write(s.Pop());
-            }
-
         }
     }
 }
